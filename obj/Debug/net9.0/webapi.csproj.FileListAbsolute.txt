@@ -30,3 +30,4 @@ E:\ConsoleApp1\webapi\obj\Debug\net9.0\refint\webapi.dll
 E:\ConsoleApp1\webapi\obj\Debug\net9.0\webapi.pdb
 E:\ConsoleApp1\webapi\obj\Debug\net9.0\webapi.genruntimeconfig.cache
 E:\ConsoleApp1\webapi\obj\Debug\net9.0\ref\webapi.dll
+E:\ConsoleApp1\webapi\obj\Debug\net9.0\webapi.sourcelink.json
